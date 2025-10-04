@@ -103,13 +103,8 @@ const Index = () => {
         data-testid="background-audio"
       >
         <source
-          src="https://res.cloudinary.com/dikazonnb/video/upload/v1759418265/ytmp3free.cc_god-wrote-this-love-christian-wedding-song-2025-heartfelt-faithbased-love-ballad-youtubemp3free.org_yfb6mp.mp3"
+          src="https://res.cloudinary.com/dylplfp6b/video/upload/v1759597217/ytmp3free.cc_over-october-ikot-official-lyric-video-youtubemp3free.org_mrijp0.mp3"
           type="audio/mpeg"
-        />
-        {/* Fallback for browsers that don't support MP3 */}
-        <source
-          src="https://www.soundjay.com/misc/sounds/clock-ticking-5.wav"
-          type="audio/wav"
         />
         Your browser does not support the audio element.
       </audio>
